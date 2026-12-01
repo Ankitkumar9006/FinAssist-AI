@@ -253,5 +253,3 @@ If you like this project:
 
 ---
 
-**Made by SARVASHAKTI SINGH**
-URL :- fin-assist-ai-main.vercel.app
